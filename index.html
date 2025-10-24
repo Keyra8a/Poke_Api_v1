@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poke api v1</title>
+    <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+     <div class="pokedex-container">
+        <h1>Pokédex</h1>
+        <div class="search-box">
+            <input type="text" id="pokemon-input" placeholder="Ingresa el nombre del Pokémon">
+            <button id="search-btn">Buscar</button>
+        </div>
+
+        <div id="pokemon-card" class="card hidden">
+            <img id="pokemon-img" alt="Imagen del Pokémon">
+            <h2 id="pokemon-name"></h2>
+        </div>
+
+        <p id="error-msg" class="error hidden">No se encontró el Pokémon. Intenta de nuevo.</p>
+    </div>
+</body>
+</html>
